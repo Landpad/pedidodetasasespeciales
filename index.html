@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Pedido de Tasas Especiales</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="pedidoForm">
+            <label for="categoriaCongelar">Categoría de tasa solicitada:</label>
+            <select id="categoriaCongelar" name="categoriaCongelar" required>
+                <option value="2">Categoría 2 (2.17M - 4.2M, Débito 2.79%, Crédito 5.79%)</option>
+                <option value="3">Categoría 3 (4.2M - 8.3M, Débito 2.29%, Crédito 5.59%)</option>
+                <option value="4">Categoría 4 (7.5M - 16.3M, Débito 1.89%, Crédito 5.29%)</option>
+                <option value="5">Categoría 5 (16.3M - 32.6M, Débito 1.49%, Crédito 4.89%)</option>
+                <option value="6">Categoría 6 (32.6M+, Débito 1.19%, Crédito 4.49%)</option>
+            </select>
+
+            <label for="nombreAsesor">Nombre asesor:</label>
+            <input type="text" id="nombreAsesor" name="nombreAsesor" required>
+
+            <label for="equipo">Equipo:</label>
+            <select id="equipo" name="equipo" required>
+                <option value="CABA2">CABA2</option>
+                <option value="CABA3">CABA3</option>
+                <option value="GBANORTE1">GBANORTE1</option>
+                <option value="GBANORTE2">GBANORTE2</option>
+                <option value="GBAOESTE1">GBAOESTE1</option>
+                <option value="GBAOESTE2">GBAOESTE2</option>
+                <option value="LPTA1">LPTA1</option>
+            </select>
+
+            <label for="tipoSeller">Tipo Seller:</label>
+            <select id="tipoSeller" name="tipoSeller" required>
+                <option value="New Seller">New Seller</option>
+                <option value="Upselling">Upselling</option>
+            </select>
+
+            <label for="consultor">Consultor:</label>
+            <select id="consultor" name="consultor" required>
+                <option value="Sí">Sí</option>
+                <option value="No">No</option>
+            </select>
+
+            <h3>Datos Seller</h3>
+
+            <label for="cuit">CUIT:</label>
+            <input type="text" id="cuit" name="cuit" required>
+
+            <label for="cuentaMP">Cuenta Mercado Pago:</label>
+            <input type="text" id="cuentaMP" name="cuentaMP" required>
+
+            <label for="condicionFiscal">Condición Fiscal:</label>
+            <select id="condicionFiscal" name="condicionFiscal" required>
+                <option value="Monotributo">Monotributo</option>
+                <option value="Responsable Inscripto">Responsable Inscripto</option>
+                <option value="Iva Exento">Iva Exento</option>
+            </select>                        
+
+            <div id="monotributoCategoriaContainer">
+                <label for="monotributoCategoria">Monotributo Categoría:</label>
+                <input type="text" id="monotributoCategoria" name="monotributoCategoria">
+            </div>
+
+            <label for="facturacionPoint">Facturación que pasaría por flujo POINT:</label>
+            <input type="text" id="facturacionPoint" name="facturacionPoint" required>
+
+            <label for="facturacionQR">Facturación que pasaría por flujo QR:</label>
+            <input type="text" id="facturacionQR" name="facturacionQR" value= 0>
+
+            <label for="cantidadDispositivos">Cantidad de Dispositivos a Vincular:</label>
+            <input type="number" id="cantidadDispositivos" name="cantidadDispositivos" required>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <script src="/src/script.js"></script>
+</body>
+</html>
