@@ -11,15 +11,15 @@
         <form id="pedidoForm">
             <label for="categoriaCongelar">Categoría de tasa solicitada:</label>
             <select id="categoriaCongelar" name="categoriaCongelar" required>
-                <option value="2">Categoría 2 (2.17M - 4.2M, Débito 2.79%, Crédito 5.79%)</option>
-                <option value="3">Categoría 3 (4.2M - 8.3M, Débito 2.29%, Crédito 5.59%)</option>
-                <option value="4">Categoría 4 (7.5M - 16.3M, Débito 1.89%, Crédito 5.29%)</option>
-                <option value="5">Categoría 5 (16.3M - 32.6M, Débito 1.49%, Crédito 4.89%)</option>
-                <option value="6">Categoría 6 (32.6M+, Débito 1.19%, Crédito 4.49%)</option>
+                <option value="2">Categoría 2 (2.5M - 4.8M, Débito 2.79%, Crédito 5.79%)</option>
+                <option value="3">Categoría 3 (4.8M - 9.6M, Débito 2.29%, Crédito 5.59%)</option>
+                <option value="4">Categoría 4 (9.6M - 18.8M, Débito 1.89%, Crédito 5.29%)</option>
+                <option value="5">Categoría 5 (18.8M - 37.5M, Débito 1.49%, Crédito 4.89%)</option>
+                <option value="6">Categoría 6 (37.5M - +, Débito 1.19%, Crédito 4.49%)</option>
             </select>
 
-            <label for="nombreAsesor">Nombre asesor:</label>
-            <input type="text" id="nombreAsesor" name="nombreAsesor" required>
+            <label for="nombreAsesor">DNI Asesor:</label>
+            <input type="number" id="nombreAsesor" name="nombreAsesor" required>
 
             <label for="equipo">Equipo:</label>
             <select id="equipo" name="equipo" required>
@@ -47,7 +47,7 @@
             <h3>Datos Seller</h3>
 
             <label for="cuit">CUIT:</label>
-            <input type="text" id="cuit" name="cuit" required>
+            <input type="number" id="cuit" name="cuit" required>
 
             <label for="cuentaMP">Cuenta Mercado Pago:</label>
             <input type="text" id="cuentaMP" name="cuentaMP" required>
@@ -60,18 +60,33 @@
             </select>                        
 
             <div id="monotributoCategoriaContainer">
-                <label for="monotributoCategoria">Monotributo Categoría:</label>
-                <input type="text" id="monotributoCategoria" name="monotributoCategoria">
+                <label for="monotributoCategoria">Monotributo Categoría:</label>                
+                <select id="monotributoCategoria" name="monotributoCategoria" required>
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+                <option value="D">D</option>
+                <option value="E">E</option>
+                <option value="F">F</option>
+                <option value="G">G</option>
+                <option value="H">H</option>
+                <option value="I">I</option>
+                <option value="J">J</option>
+                <option value="K">K</option>
+            </select>  
             </div>
 
             <label for="facturacionPoint">Facturación que pasaría por flujo POINT:</label>
-            <input type="text" id="facturacionPoint" name="facturacionPoint" required>
+            <input type="number" id="facturacionPoint" name="facturacionPoint" required>
 
             <label for="facturacionQR">Facturación que pasaría por flujo QR:</label>
-            <input type="text" id="facturacionQR" name="facturacionQR" value= 0>
+            <input type="number" id="facturacionQR" name="facturacionQR">
 
             <label for="cantidadDispositivos">Cantidad de Dispositivos a Vincular:</label>
             <input type="number" id="cantidadDispositivos" name="cantidadDispositivos" required>
+
+            <label for="observaciones">Observaciones:</label>
+            <textarea name="observaciones" id="observaciones"></textarea>
 
             <button type="submit">Enviar</button>
         </form>

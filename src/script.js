@@ -4,7 +4,7 @@ document.getElementById('monotributoCategoriaContainer').style.display = 'block'
 // Escuchar cambios en la condición fiscal
 document.getElementById('condicionFiscal').addEventListener('change', function() {
     const monotributoContainer = document.getElementById('monotributoCategoriaContainer');
-    if (this.value === 'Responsable Inscripto') {
+    if (this.value === 'Responsable Inscripto' || this.value === 'Iva Exento') {
         monotributoContainer.style.display = 'none';
     } else {
         monotributoContainer.style.display = 'block';
@@ -28,6 +28,7 @@ document.getElementById('pedidoForm').addEventListener('submit', function(event)
     const facturacionPoint = document.getElementById('facturacionPoint').value;
     const facturacionQR = document.getElementById('facturacionQR').value;
     const cantidadDispositivos = document.getElementById('cantidadDispositivos').value;
+    const observaciones = document.getElementById('observaciones').value;
 
     // Armado del mensaje
     let mensaje = 
@@ -59,6 +60,12 @@ Facturación que pasaría por flujo POINT: ${facturacionPoint}`
     mensaje +=`
     
 Cantidad de Dispositivos: ${cantidadDispositivos}`;
+
+    if (observaciones != "") {
+        mensaje += `\nObservaciones: ${observaciones}`;
+    }
+
+    mensaje +=
 
 console.log(mensaje);
 
